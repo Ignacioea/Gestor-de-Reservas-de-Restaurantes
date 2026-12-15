@@ -1,0 +1,59 @@
+.login-page {
+    background-image: linear-gradient(rgba(15, 12, 10, 0.55), rgba(15, 12, 10, 0.65)), url('img/bar-interior.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: rgba(25, 21, 18, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 163, 89, 0.45);
+    border-radius: 12px;
+}
+
+.login-card-header {
+    background-color: rgba(212, 163, 89, 0.14);
+    border-bottom: 1px solid rgba(212, 163, 89, 0.3);
+}
+
+.login-title {
+    color: #e5b869;
+}
+
+.login-label {
+    color: #e2dcd5;
+}
+
+.login-input {
+    background-color: rgba(38, 33, 28, 0.85);
+    color: #ffffff;
+    border: 1px solid rgba(212, 163, 89, 0.35);
+}
+
+.login-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.login-input:focus {
+    background-color: rgba(38, 33, 28, 0.95);
+    color: #ffffff;
+    box-shadow: 0 0 0 0.2rem rgba(212, 163, 89, 0.25);
+    border-color: #d4a359;
+}
+
+.btn-login {
+    background-color: #d4a359;
+    color: #181512;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-login:hover {
+    background-color: #e5b869;
+    color: #181512;
+}

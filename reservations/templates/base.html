@@ -53,6 +53,19 @@
                     </a>
                 </nav>
             </div>
+            {% if user.is_authenticated %}
+                <div class="mt-auto px-3 py-3 border-top border-secondary border-opacity-25">
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                        <span class="text-light small text-truncate">
+                            Hola, <strong style="color: #e5b869;">{{ user.username }}</strong>
+                        </span>
+                        <form method="post" action="{% url 'logout' %}" class="m-0">
+                            {% csrf_token %}
+                            <button type="submit" class="btn btn-sm btn-outline-danger">Salir</button>
+                        </form>
+                    </div>
+                </div>
+            {% endif %}
         </aside>
 
         <!-- Área Derecha: Contenido de cada página-->
